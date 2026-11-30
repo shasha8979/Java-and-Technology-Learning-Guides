@@ -21,48 +21,16 @@ Durante el desarrollo de las diferentes guías se trabajaron tecnologías y herr
 - **Visual Studio Code:** Entorno de desarrollo.
 - **HTML, CSS y JavaScript:** Tecnologías para el desarrollo web.
 
-##  Estructura del repositorio
+## 📚 Panorama de las 8 sesiones
 
-```text
-Java-and-Technology-Learning-Guides/
-│
-├── Java/
-│   ├── Fundamentos/
-│   ├── Programacion-Orientada-a-Objetos/
-│   ├── Colecciones/
-│   └── Ejercicios/
-│
-├── Spring-Boot/
-│   ├── Introduccion/
-│   ├── Controladores/
-│   ├── Servicios/
-│   ├── Repositorios/
-│   └── APIs-REST/
-│
-├── Bases-de-Datos/
-│   └── MySQL/
-│
-├── Herramientas/
-│   ├── Git-GitHub/
-│   ├── Maven/
-│   └── Postman/
-│
-└── README.md
-```
-
-*La estructura se irá actualizando a medida que se incorporen nuevas guías y tecnologías.*
-
-##  Contenido
-
-Cada guía puede incluir:
-
-- Descripción del tema.
-- Objetivos de aprendizaje.
-- Conceptos fundamentales.
-- Explicación paso a paso.
-- Ejemplos de implementación.
-- Código fuente.
-- Ejercicios prácticos y conclusiones.
+1. **Introducción** a Java y Spring Boot.
+2. **Fundamentos** de Java: clases, objetos y métodos.
+3. **Programación** orientada a objetos y colecciones.
+4. **Controladores** REST completos (GET, POST, PUT, DELETE).
+5. **Capas** de la aplicación: servicios e inyección de dependencias.
+6. **Persistencia** de datos con Spring Data JPA y base de datos.
+7. **Validaciones**, manejo de errores y seguridad básica.
+8. **Proyecto final**: API de gestión (tareas o biblioteca).
 
 ##  Propósito académico
 
