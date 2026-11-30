@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="src/java.jpg" alt="Java" width="300">
+</p>
+
 #  Java & Technology Learning Guides
 
 Repositorio dedicado a la documentación, desarrollo y recopilación de guías prácticas realizadas durante el trimestre académico, enfocadas en el aprendizaje de **Java, programación y diferentes tecnologías relacionadas con el desarrollo de software**.
