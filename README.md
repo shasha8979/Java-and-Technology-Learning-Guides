@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="src/java.jpg" alt="Java" width="100">
+  <img src="src/java.jpg" alt="Java" width="800">
 </p>
 
 #  Java & Technology Learning Guides
